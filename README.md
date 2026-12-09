@@ -4,7 +4,9 @@ A Canadian-dollar PC workbench with component compatibility, budget recommendati
 
 An independent, AI-assisted frontend demonstration built with **HTML, CSS and vanilla JavaScript**. No framework, runtime dependencies, backend or API keys are required.
 
-**Deployment status:** publication approved; deployment pending. Repository owner: `kwondongha0219-dev`. The project address being prepared is `https://kwondongha0219-dev.github.io/frost-pc/`; it is not a verified live link.
+**Live demo:** [FROST PC](https://kwondongha0219-dev.github.io/frost-pc/)
+
+Published from `main / (root)` on GitHub Pages. Verified December 8, 2026.
 
 ## Features
 
