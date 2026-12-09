@@ -2,7 +2,7 @@
 
 A Canadian-dollar PC workbench with component compatibility, budget recommendations, optimization and a demo shopping cart.
 
-An independent, AI-assisted frontend demonstration built with **HTML, CSS and vanilla JavaScript**. No framework, runtime dependencies, backend or API keys are required.
+An independent, AI-assisted frontend demonstration built with **HTML, CSS and vanilla JavaScript**. No framework, build step, backend or API keys are required for the application. Optional visitor analytics is configured separately.
 
 **Live demo:** [FROST PC](https://kwondongha0219-dev.github.io/frost-pc/)
 
@@ -71,3 +71,7 @@ Hardware illustrations are original bundled SVGs. See [asset credits](assets/SOU
 A source-code license has not been selected; third-party asset terms remain separate. This project is a portfolio/learning demonstration, not a claim of unaided authorship or a production service.
 
 Any future real billing requires separate approval, an authenticated backend, payment/account setup, verified server-side entitlements and (if the operator is under 18) parent/guardian involvement. No billing integration is present here.
+
+## Visitor statistics
+
+Cloudflare Web Analytics is configured for this project. Counts begin with this installation; past visits cannot be recovered. See [analytics setup and privacy details](docs/ANALYTICS.md). The free application works when tracking is disabled or blocked.
