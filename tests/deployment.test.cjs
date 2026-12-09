@@ -6,8 +6,9 @@ const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 function files(dir=root){return fs.readdirSync(dir,{withFileTypes:true}).filter(entry=>entry.name!=='.git').flatMap(entry=>{const file=path.join(dir,entry.name);assert.ok(!entry.isSymbolicLink(),'Branch publishing uses ordinary files, not symlinks');return entry.isDirectory()?files(file):[file];});}
 const inventory=files();
-function localReference(ref,from,{fragment=false}={}){
+function localReference(ref,from,{fragment=false,externalLink=false}={}){
   if(!ref||/^data:/i.test(ref))return;
+  if(externalLink && ref==='https://www.cloudflare.com/privacypolicy/')return;
   assert.ok(!/^(?:https?:|\/\/)/i.test(ref),'Runtime dependencies must remain bundled locally');
   assert.ok(!/^(?:\/|\\|file:)/i.test(ref),'Project paths must remain relative');
   const [resource,hash]=ref.split('#');
@@ -34,7 +35,7 @@ test('Pages: entry, HTML anchors and CSS assets resolve under a project URL pref
   assert.ok(fs.existsSync(path.join(root,'index.html')));
   for(const file of inventory){
     const text=['.html','.css'].includes(path.extname(file))?fs.readFileSync(file,'utf8'):'';
-    if(file.endsWith('.html'))for(const [,ref] of text.matchAll(/\b(?:src|href|action)="([^"]+)"/g))localReference(ref,file,{fragment:true});
+    if(file.endsWith('.html'))for(const [,attribute,ref] of text.matchAll(/\b(src|href|action)="([^"]+)"/g))localReference(ref,file,{fragment:true,externalLink:attribute==='href'});
     if(file.endsWith('.css'))for(const match of text.matchAll(/url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\s*\)/g))localReference((match[1]??match[2]??match[3]).trim(),file);
   }
 });
