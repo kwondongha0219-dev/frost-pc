@@ -1,0 +1,6 @@
+FROST PC illustrations
+
+Original code-native SVG product artwork created for this learning project.
+All hardware illustrations are fictional and do not reproduce manufacturer product photography.
+Files: hero-pc.svg, gpu.svg, cpu.svg, ram.svg, motherboard.svg, storage.svg, psu.svg, case.svg, cooler.svg.
+No external fonts, images, libraries, APIs, or paid services are required.

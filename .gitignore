@@ -1,0 +1,23 @@
+# Local operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+# Generated or temporary files
+node_modules/
+coverage/
+playwright-report/
+test-results/
+*.log
+*.zip
+__pycache__/

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" fill="none">
+<defs>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#e6edf1"/><stop offset=".65" stop-color="#a5b7c0"/><stop offset="1" stop-color="#f5fafc"/></linearGradient>
+ <linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#d3e0e7"/></linearGradient>
+ <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334b5b"/><stop offset="1" stop-color="#10212e"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c5e9f4" stop-opacity=".1"/><stop offset=".4" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#78d8ef" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="cyan"><stop stop-color="#d0ffff"/><stop offset=".45" stop-color="#1bd6ed"/><stop offset="1" stop-color="#06a3bf"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feGaussianBlur stdDeviation="10"/></filter>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+ <radialGradient id="fan"><stop stop-color="#fff"/><stop offset=".5" stop-color="#b5d6df"/><stop offset=".75" stop-color="#e9f8fb"/><stop offset="1" stop-color="#5c818e"/></radialGradient>
+ 
+</defs><ellipse cx="245" cy="293" rx="155" ry="18" fill="#7ba6b5" opacity=".2" filter="url(#shadow)"/>
+<g transform="matrix(1 .1 -.3 .8 146 44)"><rect width="241" height="285" rx="7" fill="#345762" stroke="#a0beca" stroke-width="4"/>
+<path d="M21 15V73H70V96M34 11V60H82V80M210 9V35H144M15 160H58V259H79M212 271V231H177V201M103 273V245H144V219" stroke="#719ca8" stroke-width="2"/>
+<path d="M0 15H40V103H0Z" fill="url(#metal)"/><path d="M8 23V94M15 23V94M22 23V94M29 23V94" stroke="#88a8b7" stroke-width="3"/>
+<rect x="62" y="12" width="100" height="25" rx="3" fill="url(#metal)"/><path d="M70 20H153M70 28H153" stroke="#86a7b4" stroke-width="3"/>
+<rect x="70" y="56" width="78" height="82" rx="3" fill="#9ab7c2" stroke="#e3eef4" stroke-width="6"/><rect x="84" y="69" width="50" height="54" fill="#c4d8df"/>
+<path d="M164 52V149M177 52V149M190 52V149M203 52V149" stroke="#c5e3ec" stroke-width="7"/>
+<path d="M165 51V148M191 51V148" stroke="#58d9eb" stroke-width="3"/>
+<path d="M25 164H170M25 207H170M25 251H170" stroke="#d1e9f0" stroke-width="8"/><path d="M27 164H151M27 207H151M27 251H151" stroke="#5c7b88" stroke-width="3"/>
+<path d="M153 170H230V227H192Z" fill="url(#metal)"/><text x="179" y="197" fill="#557d90" font-family="Arial,sans-serif" font-weight="700" font-size="12">FROST</text>
+<path d="M162 178H214" stroke="#21d6ed" stroke-width="3"/>
+<circle cx="41" cy="129" r="14" fill="url(#metal)"/><circle cx="8" cy="8" r="4" fill="#f5fcff" stroke="#658d9d" stroke-width="2"/><circle cx="231" cy="8" r="4" fill="#f5fcff" stroke="#658d9d" stroke-width="2"/><circle cx="8" cy="275" r="4" fill="#f5fcff" stroke="#658d9d" stroke-width="2"/><circle cx="231" cy="275" r="4" fill="#f5fcff" stroke="#658d9d" stroke-width="2"/><circle cx="152" cy="149" r="4" fill="#f5fcff" stroke="#658d9d" stroke-width="2"/><circle cx="16" cy="142" r="4" fill="#f5fcff" stroke="#658d9d" stroke-width="2"/></g></svg>
