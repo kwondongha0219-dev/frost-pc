@@ -26,7 +26,7 @@ This was a targeted source/metadata review, not a guarantee against every possib
 
 ## Link and asset check
 
-Static asset references, relative paths, anchors/hash routes and local documentation links passed. All 19 SVGs across the packages parsed as XML. Public GitHub Pages documentation and the original image-credit/license URLs returned HTTP 200 on this date. The planned Pages address is not live and was not treated as a working external link. There are no external runtime asset requests.
+Static asset references, relative paths, anchors/hash routes and local documentation links passed. All 19 SVGs across the packages parsed as XML. Public GitHub Pages documentation and the original image-credit/license URLs returned HTTP 200 on this date. The planned Pages address was not live during that pre-publication check; the verified live address is recorded below. There are no external runtime asset requests.
 
 ## Browser smoke check
 
@@ -34,6 +34,12 @@ Balanced totals ($2,101.71 CAD), the $2,000 optimizer preview ($1,966.11 CAD), c
 
 At **320, 768 and 1440 CSS pixels**, the document width matched the viewport, with **0 observed broken images** and **0 observed console errors/warnings**. These local previews used project-name URL prefixes, matching the path shape of a Pages project site. They are not a substitute for checking the live deployment after approval.
 
-## Remaining publication steps
+## Live publication check
 
-Use **main / root** branch publishing for the approved public repository. A custom domain, custom deployment workflow and paid services are not required. The repository README records the live address once verified.
+Published with the user's approval under `kwondongha0219-dev` and verified December 8, 2026: [FROST PC](https://kwondongha0219-dev.github.io/frost-pc/). The public repository uses **main / (root)** branch publishing with enforced HTTPS and no custom domain.
+
+All 65 reviewed repository files across the three projects were compared byte for byte with the uploaded GitHub source before the status documentation was updated. The temporary source-import helpers were removed. All **36 live HTML, CSS, JavaScript and image paths** returned HTTP 200 and matched their reviewed local bytes; there were no missing runtime assets.
+
+The independent tests also passed on GitHub: APEX **9/9**, FROST **34/34**, NEXUS **11/11**. Live browser checks exercised APEX vehicle search/details, FROST recommendation/apply/optimizer and demo-payment disclosures, and NEXUS library search and SVG analytics. At the live 1280-pixel desktop viewport, no horizontal overflow, broken images or console errors/warnings were observed. The 320/768/1440 responsive checks above were performed locally on the same application files.
+
+The runtime source and artwork remain identical to the original development copies. Checkout, subscriptions, viewing requests and gameplay remain simulations. No backend, billing account, personal access token, runtime API, paid hosting or paid service was configured. Future changes pushed to `main` update the public site.
